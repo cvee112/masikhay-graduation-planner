@@ -1,4 +1,5 @@
 import { useState, useRef, useEffect } from "react";
+import { Analytics } from "@vercel/analytics/react";
 
 const MONTHS = ["Feb 2026", "Mar 2026", "Apr 2026", "May 2026", "Jun 2026", "Jul 2026", "Aug 2026"];
 const MONTH_STARTS = [0, 1, 2, 3, 4, 5, 6];
@@ -356,6 +357,7 @@ export default function GanttChart() {
           </div>
         </div>
       )}
+      <Analytics />
     </div>
   );
 }
