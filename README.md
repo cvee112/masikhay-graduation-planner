@@ -56,9 +56,3 @@ That's it — live URL in ~30 seconds.
 ├── vite.config.js      # Vite config
 └── package.json
 ```
-
-## Graduation Committee
-
-- **9 members**: 5 PGI Council + 4 volunteers
-- **Acting Head**: Carl (PGI Council President)
-- **Target Date**: 1st week of August 2026
